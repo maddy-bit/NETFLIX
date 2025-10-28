@@ -48,7 +48,7 @@ body {
 #container netflixintro[letter=N] {
   transform-origin: 30% center;
 }
-#container netflixintro[letter=N] .helper-1 {
+#container netflixintro[letter=N] .helper-1  {
   width: 19.5%;
   height: 100%;
   background-color: rgba(228, 9, 19, 0.5);
